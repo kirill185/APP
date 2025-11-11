@@ -1,0 +1,17 @@
+C:\Users\Student\source\repos\WinApp\WinF\bin\Debug\net8.0-windows\WinF.exe
+C:\Users\Student\source\repos\WinApp\WinF\bin\Debug\net8.0-windows\WinF.deps.json
+C:\Users\Student\source\repos\WinApp\WinF\bin\Debug\net8.0-windows\WinF.runtimeconfig.json
+C:\Users\Student\source\repos\WinApp\WinF\bin\Debug\net8.0-windows\WinF.dll
+C:\Users\Student\source\repos\WinApp\WinF\bin\Debug\net8.0-windows\WinF.pdb
+C:\Users\Student\source\repos\WinApp\WinF\obj\Debug\net8.0-windows\WinF.FormLogin.resources
+C:\Users\Student\source\repos\WinApp\WinF\obj\Debug\net8.0-windows\WinF.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\WinApp\WinF\obj\Debug\net8.0-windows\WinF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\WinApp\WinF\obj\Debug\net8.0-windows\WinF.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\WinApp\WinF\obj\Debug\net8.0-windows\WinF.AssemblyInfo.cs
+C:\Users\Student\source\repos\WinApp\WinF\obj\Debug\net8.0-windows\WinF.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\WinApp\WinF\obj\Debug\net8.0-windows\WinF.dll
+C:\Users\Student\source\repos\WinApp\WinF\obj\Debug\net8.0-windows\refint\WinF.dll
+C:\Users\Student\source\repos\WinApp\WinF\obj\Debug\net8.0-windows\WinF.pdb
+C:\Users\Student\source\repos\WinApp\WinF\obj\Debug\net8.0-windows\WinF.genruntimeconfig.cache
+C:\Users\Student\source\repos\WinApp\WinF\obj\Debug\net8.0-windows\ref\WinF.dll
+C:\Users\Student\source\repos\WinApp\WinF\obj\Debug\net8.0-windows\WinF.Form1.resources
